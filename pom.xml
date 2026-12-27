@@ -50,14 +50,17 @@
         </resources>
     </build>
     <repositories>
+        <repositories>
+        <!-- Central Maven repository -->
         <repository>
-            <id>nukkitx</id>
-            <url>https://repo.opencollab.dev/main</url>
+            <id>central</id>
+            <url>https://repo.maven.apache.org/maven2/</url>
         </repository>
+        <!-- PowerNukkitX official repository -->
         <repository>
-            <id>dv8tion</id>
-            <name>m2-dv8tion</name>
-            <url>https://m2.dv8tion.net/releases</url>
+            <id>PowerNukkitX-releases</id>
+            <name>PowerNukkitX Repository</name>
+            <url>https://repo.powernukkitx.org/releases</url>
         </repository>
     </repositories>
     <dependencies>
